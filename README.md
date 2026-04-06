@@ -127,7 +127,7 @@ supply-chain-performance-analysis/
 ## Related Projects
 
 - [E-Commerce Customer Behaviour Analysis](https://github.com/KrunalAmbarte/ecommerce-customer-behaviour-analysis)
-- Financial Fraud Detection & Transaction Pattern Analysis
+- [Financial Fraud Detection & Transaction Pattern Analysis](https://github.com/KrunalAmbarte/financial-fraud-detection)
 
 ---
 
